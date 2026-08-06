@@ -1,0 +1,79 @@
+{
+  "version": 1,
+  "timezone": "Asia/Shanghai",
+  "brand_context": "",
+  "feishu_doc_sync": {
+    "enabled": false,
+    "auto_sync_on_complete": false,
+    "app_id": "",
+    "source_wiki_node_token": "",
+    "wiki_url_prefix": "https://example.feishu.cn/wiki/",
+    "include_images": true
+  },
+  "wechat_draft_sync": {
+    "enabled": false,
+    "auto_sync_on_complete": false,
+    "explicit_sync_required": true,
+    "app_id": "",
+    "author": "",
+    "content_source_url": "",
+    "need_open_comment": 0,
+    "only_fans_can_comment": 0
+  },
+  "wechat_layout": {
+    "enabled": true,
+    "engine": "gzh-design",
+    "theme": "zen-whitespace",
+    "primary_color": "#FD5503",
+    "generate_preview": true,
+    "validator_path": "",
+    "preview_wrapper_path": ""
+  },
+  "cover_generation": {
+    "enabled": true,
+    "required_on_complete": true,
+    "engine": "codex_image2",
+    "model": "gpt-image-2",
+    "fallback_engine": "none",
+    "template": "art_directed",
+    "theme_detection": "auto",
+    "width": 900,
+    "height": 383,
+    "aspect_ratio": "900:383",
+    "output_name": "cover-900x383.png",
+    "max_title_lines": 2,
+    "max_title_chars": 16,
+    "max_text_groups": 2,
+    "min_image_area_ratio": 0.70,
+    "max_supporting_images": 4,
+    "brand_label": "你的品牌",
+    "style_reference_paths": []
+  },
+  "working_days": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+  "article": {
+    "body_min_chars": 350,
+    "body_max_chars": 900,
+    "alternative_title_count": 5,
+    "require_summary": true,
+    "require_single_cta": true,
+    "default_cta_text": "微信搜索品牌名，上传一张照片，做我的同款~",
+    "human_approval_required": true,
+    "require_product_intro": true,
+    "product_intro_terms": ["你的品牌"],
+    "require_how_to": true,
+    "how_to_heading": "制作方法",
+    "max_steps": 3,
+    "preferred_paragraph_max_chars": 90
+  },
+  "rights_statuses": ["可公开", "内部示例", "待确认", "不可公开"],
+  "image_roles": ["original", "result", "comparison", "detail", "other"],
+  "forbidden_phrases": ["一键封神", "颠覆行业", "革命性", "黑科技", "百分百还原", "绝对不会失败"],
+  "unsupported_claim_patterns": ["数据显示", "大量用户", "很多用户反馈", "用户都说", "好评如潮"],
+  "paths": {
+    "inbox": "data/inbox",
+    "requests": "data/requests",
+    "outbox": "data/outbox",
+    "archive": "data/archive",
+    "state": "data/state"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "job_id": "20260806-example-play",
+  "status": "pending",
+  "play": {
+    "name": "把旅行照做成纪念海报",
+    "one_line_effect": "上传旅行照片，生成一张城市纪念海报",
+    "target_user": "想整理旅行照片的人",
+    "use_scenario": "旅行结束后留念",
+    "suitable_photos": "主体清楚且包含人物或城市地标的照片"
+  },
+  "images": [
+    {
+      "path": "D:/replace-with-your-path/original.jpg",
+      "role": "original",
+      "rights_status": "待确认",
+      "description": "替换成真实且已确认用途的原图"
+    },
+    {
+      "path": "D:/replace-with-your-path/result.jpg",
+      "role": "result",
+      "rights_status": "待确认",
+      "description": "替换成真实生成结果"
+    }
+  ],
+  "cta": {
+    "text": "微信搜索品牌名，上传一张照片，做我的同款~",
+    "url": ""
+  }
+}

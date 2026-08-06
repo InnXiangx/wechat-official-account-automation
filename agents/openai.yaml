@@ -1,0 +1,4 @@
+interface:
+  display_name: "微信公众号自动化"
+  short_description: "分步骤完成公众号文章写稿、封面、排版、校验与草稿箱同步"
+  default_prompt: "Use $wechat-official-account-automation to create and process a WeChat Official Account article task."

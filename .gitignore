@@ -1,0 +1,6 @@
+config.json
+data/
+*.dpapi
+*.log
+.DS_Store
+Thumbs.db
